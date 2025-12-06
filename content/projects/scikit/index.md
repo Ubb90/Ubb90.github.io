@@ -1,15 +1,18 @@
 ---
-title: scikit-learn
-date: 2023-10-26
+title: Simple PyBullet ROS2
+date: 2023-05-20
 links:
   - type: site
-    url: https://github.com/scikit-learn/scikit-learn
+    url: https://github.com/Ubb90/simple_pybullet_ros2
+  - type: code
+    url: https://github.com/Ubb90/simple_pybullet_ros2
 tags:
-  - Hugo
-  - HugoBlox
-  - Markdown
+  - ROS2
+  - PyBullet
+  - Simulation
+  - Robotics
 ---
 
-scikit-learn is a Python module for machine learning built on top of SciPy and is distributed under the 3-Clause BSD license.
+<p style="text-align: justify;">A repository containing 2 tasks for PyBullet using ROS2. Provides simple examples and integration patterns for using PyBullet physics simulation with ROS2.</p>
 
 <!--more-->

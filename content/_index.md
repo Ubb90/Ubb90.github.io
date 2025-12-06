@@ -34,14 +34,14 @@ sections:
         shape: circle # Options: circle (default), square, rounded
   - block: markdown
     content:
-      title: '📚 My Research'
+      title: '🤖 My Research'
       subtitle: ''
       text: |-
-        Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
+        <p style="text-align: justify;">I'm a Research Associate at the University of Glasgow, specializing in teleoperation, mixed reality, and reproducible robotic manipulation with expertise in arm, fabric, and garment manipulation. My research vision is to democratize human-robot collaboration by developing reproducible teleoperation frameworks that enable non-expert users to perform complex manipulation tasks through intuitive mixed-reality interfaces.</p>
 
-        I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
+        <p style="text-align: justify;">I have published first-author papers at leading robotics venues (ICRA, IROS, RA-L, T-RO) and contributed to open-source frameworks and datasets. Winner of the ICRA2023 Manufacturing Robotics Challenge. I develop and maintain several ROS2-based packages including TelesimPnP and ImmerTwin-PnP, making teleoperation accessible to researchers worldwide.</p>
 
-        Please reach out to collaborate 😃
+        <p style="text-align: justify;">IEEE Student Member and active reviewer for major robotics conferences. Please reach out to collaborate on robotics research, teleoperation systems, or reproducible manipulation! 🤖</p>
     design:
       columns: '1'
   - block: collection
@@ -68,41 +68,12 @@ sections:
   - block: collection
     id: talks
     content:
-      title: Recent & Upcoming Talks
+      title: Personal Development
       filters:
         folders:
           - events
     design:
       view: card
-  - block: collection
-    id: news
-    content:
-      title: Recent News
-      subtitle: ''
-      text: ''
-      # Page type to display. E.g. post, talk, publication...
-      page_type: blog
-      # Choose how many pages you would like to display (0 = all pages)
-      count: 10
-      # Filter on criteria
-      filters:
-        author: ''
-        category: ''
-        tag: ''
-        exclude_featured: false
-        exclude_future: false
-        exclude_past: false
-        publication_type: ''
-      # Choose how many pages you would like to offset by
-      offset: 0
-      # Page order: descending (desc) or ascending (asc) date.
-      order: desc
-    design:
-      # Choose a layout view
-      view: card
-      # Reduce spacing
-      spacing:
-        padding: [0, 0, 0, 0]
   - block: cta-card
     demo: true # Only display this section in the Hugo Blox Builder demo site
     content:
